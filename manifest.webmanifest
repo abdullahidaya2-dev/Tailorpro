@@ -1,0 +1,10 @@
+{
+  "name": "TailorPro - Tailor Shop Manager",
+  "short_name": "TailorPro",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f4ed",
+  "theme_color": "#173f35",
+  "description": "Offline tailor shop customer, measurement, order and payment manager",
+  "icons": []
+}
